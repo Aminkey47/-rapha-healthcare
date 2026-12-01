@@ -1,8 +1,7 @@
 # Rapha Healthcare 🏥
 ### Building a Healthcare Management System: The Journey, The Challenges and The Lessons
 
-**Developer:** Aminkey47  
-**Repository:** [github.com/Aminkey47/-rapha-healthcare](https://github.com/Aminkey47/-rapha-healthcare)  
+**Developer:** Mohamedamin Abdi  
 **Technology:** PHP, MySQL, HTML, CSS and JavaScript
 
 ---
