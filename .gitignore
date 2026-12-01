@@ -1,0 +1,15 @@
+# Environment secrets
+.env
+
+# Composer dependencies
+/vendor/
+
+# Application logs
+/storage/logs/*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+*.bak
+*.bak-*
