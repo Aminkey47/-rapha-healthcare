@@ -12,4 +12,4 @@
 Thumbs.db
 
 *.bak
-*.bak-*
+*.bak-*.git-sha1-backup/
